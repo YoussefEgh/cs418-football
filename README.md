@@ -1,4 +1,7 @@
 # cs418-football
+
+**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
+
 ## Research Question
 Home-Field Advantage in Soccer - How does playing at home affect team performance and match outcomes? 
 
